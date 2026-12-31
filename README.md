@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/icon.png" width="96" alt="Juragan Cukur Rambut icon" /></p>
+
 <div align="center">
 
 # Juragan Cukur Rambut
@@ -58,6 +60,11 @@ Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS 4 · shadcn/ui
 | <img src="assets/screenshots/m-testimoni.png" alt="Reviews"> | <img src="assets/screenshots/m-admin-login.png" alt="Admin login"> | <img src="assets/screenshots/m-admin-dashboard.png" alt="Admin dashboard"> | |
 
 Screenshots were taken from a local production build; the admin screens use a demo password and no real data.
+
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
 
 ## Source code
 
